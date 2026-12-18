@@ -113,7 +113,6 @@ export default function App() {
           <h2 id="about-heading" className="col-md-4">Про проєкт</h2>
           <div className="col-md-8">
             <p>«Поруч» — проєкт для мешканців і гостей Харкова. На мапі можна вибрати категорію та натиснути на позначку, щоб побачити адресу.</p>
-            <p>Усі точки на мапі тестові. Їх не можна використовувати для пошуку безпечного місця.</p>
             <a className="source" href="https://bezpeka.dsns.gov.ua/contacts" target="_blank" rel="noreferrer">
               Контакти на сайті ДСНС <ExternalLink size={16} />
             </a>
