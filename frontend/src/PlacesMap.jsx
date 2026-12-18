@@ -139,10 +139,12 @@ export default function PlacesMap() {
         >
           {expanded ? <Minimize size={20} /> : <Maximize size={20} />}
         </button>
-        <div className="map-note" role="status">
-          <Info size={16} />
-          {error ? "Не вдалося завантажити точки" : "Демонстраційні дані"}
-        </div>
+        {error && (
+          <div className="map-note" role="status">
+            <Info size={16} />
+            Не вдалося завантажити точки
+          </div>
+        )}
         <MapContainer
           center={center}
           zoom={zoom}
